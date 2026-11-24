@@ -1,0 +1,23 @@
+{
+  "name": "jawib-wa-elab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "لعبة جاوب والعب — بطولة بطاقات وأسئلة أونلاين",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:server": "npm --workspace=@jawib/server run dev",
+    "dev:web": "npm --workspace=@jawib/web run dev",
+    "dev:flutter": "node scripts/dev_flutter.js",
+    "dev": "node scripts/dev.js",
+    "build": "npm run build --workspaces",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "vitest": "^1.6.0"
+  }
+}

@@ -1,0 +1,4455 @@
+{
+  "categories": [
+    {
+      "id": "social_history",
+      "nameAr": "الاجتماعيات والتاريخ",
+      "nameEn": "Social Studies & History",
+      "descriptionAr": "أسئلة في التاريخ العربي والإسلامي، الجغرافيا، والشخصيات المؤثرة والأحداث التاريخية.",
+      "icon": "Landmark",
+      "color": "#3B82F6",
+      "enabled": true
+    },
+    {
+      "id": "riddles_logic",
+      "nameAr": "الألغاز والمنطق",
+      "nameEn": "Riddles & Logic",
+      "descriptionAr": "ألغاز ذكاء، أحاجي رياضية وحسابية، وتفكير منطقي حاسم وسريع.",
+      "icon": "Brain",
+      "color": "#8B5CF6",
+      "enabled": true
+    },
+    {
+      "id": "movies",
+      "nameAr": "الأفلام",
+      "nameEn": "Movies",
+      "descriptionAr": "سينما عربية وعالمية، مخرجون، جوائز كبرى، واقتباسات سينمائية شهيرة.",
+      "icon": "Film",
+      "color": "#EC4899",
+      "enabled": true
+    },
+    {
+      "id": "series",
+      "nameAr": "المسلسلات",
+      "nameEn": "TV Series",
+      "descriptionAr": "أشهر المسلسلات العربية والعالمية، حبكات درامية، وشخصيات درامية بارزة.",
+      "icon": "Tv",
+      "color": "#F59E0B",
+      "enabled": true
+    },
+    {
+      "id": "anime",
+      "nameAr": "الأنيمي",
+      "nameEn": "Anime",
+      "descriptionAr": "عوالم الأنيمي والمانغا، القدرات، المعارك الأسطورية، وشخصيات محبوبة.",
+      "icon": "Sparkles",
+      "color": "#10B981",
+      "enabled": true
+    },
+    {
+      "id": "hussaini_heritage",
+      "nameAr": "العزاء والتراث الحسيني",
+      "nameEn": "Hussaini Heritage & Mourning",
+      "descriptionAr": "تراث واقعة الطف والشعائر والقصائد الحسينية الموثقة وفق المذهب الشيعي الجعفري بدقة واحترام.",
+      "icon": "Moon",
+      "color": "#065F46",
+      "enabled": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "sh_01",
+      "categoryId": "social_history",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "في أي عام وقعت معركة حطين الشهيرة بقيادة صلاح الدين الأيوبي؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "1187 ميلادي"
+        },
+        {
+          "id": "opt_2",
+          "text": "1192 ميلادي"
+        },
+        {
+          "id": "opt_3",
+          "text": "1258 ميلادي"
+        },
+        {
+          "id": "opt_4",
+          "text": "1099 ميلادي"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "وقعت معركة حطين الفاصلة في 4 يوليو 1187م ومهدت لفتح القدس.",
+      "sourceReference": "ابن الأثير - الكامل في التاريخ",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sh_02",
+      "categoryId": "social_history",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "ما هي عاصمة الدولة العباسية قبل تأسيس مدينة بغداد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "الهاشمية في الكوفة"
+        },
+        {
+          "id": "opt_2",
+          "text": "سامراء"
+        },
+        {
+          "id": "opt_3",
+          "text": "الفسطاط"
+        },
+        {
+          "id": "opt_4",
+          "text": "دمشق"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "اتخذ أبو العباس السفاح الهاشمية قرب الكوفة والأنبار مقراً قبل أن يبني المنصور بغداد.",
+      "sourceReference": "تاريخ الطبري",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sh_03",
+      "categoryId": "social_history",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "من هو القائد المسلم الذي قاد جيوش المسلمين في معركة بلاط الشهداء (تور) عام 732م؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "عبد الرحمن الغافقي"
+        },
+        {
+          "id": "opt_2",
+          "text": "طارق بن زياد"
+        },
+        {
+          "id": "opt_3",
+          "text": "موسى بن نصير"
+        },
+        {
+          "id": "opt_4",
+          "text": "عقبة بن نافع"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "قاد عبد الرحمن الغافقي جيش الأندلس واستشهد في المعركة ضد شارل مارتيل.",
+      "sourceReference": "ابن عبد الحكم - فتوح مصر والمغرب",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sh_04",
+      "categoryId": "social_history",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "أي الحضارات القديمة عُرفت بابتكار الكتابة المسمارية؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "الحضارة السومرية"
+        },
+        {
+          "id": "opt_2",
+          "text": "الحضارة الفينيقية"
+        },
+        {
+          "id": "opt_3",
+          "text": "الحضارة الفرعونية"
+        },
+        {
+          "id": "opt_4",
+          "text": "الحضارة الآشورية"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "ابتكر السومريون في جنوب وادي الرافدين الكتابة المسمارية في الألفية الرابعة قبل الميلاد.",
+      "sourceReference": "طه باقر - مقدمة في تاريخ الحضارات القديمة",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sh_05",
+      "categoryId": "social_history",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "ما المعاهدة التي أنهت الحرب العالمية الأولى رسمياً عام 1919؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "معاهدة فرساي"
+        },
+        {
+          "id": "opt_2",
+          "text": "معاهدة سيفر"
+        },
+        {
+          "id": "opt_3",
+          "text": "معاهدة لوزان"
+        },
+        {
+          "id": "opt_4",
+          "text": "مؤتمر يالطا"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "وُقعت معاهدة فرساي في قصر فرساي بفرنسا في يونيو 1919.",
+      "sourceReference": "الموسوعة التاريخية الحديثة",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sh_06",
+      "categoryId": "social_history",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "من بنى جامع الزيتونة التاريخي في تونس؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "حسان بن النعمان"
+        },
+        {
+          "id": "opt_2",
+          "text": "عقبة بن نافع"
+        },
+        {
+          "id": "opt_3",
+          "text": "المعز لدين الله"
+        },
+        {
+          "id": "opt_4",
+          "text": "طارق بن زياد"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "أسسه حسان بن النعمان الغساني عام 79هـ بعد فتح قرطاج وتونس.",
+      "sourceReference": "تاريخ ابن خلدون",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sh_07",
+      "categoryId": "social_history",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "ما هي أطول سلالة حاكمة استمرت في حكم الصين الإمبراطورية؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "سلالة تشو (Zhou)"
+        },
+        {
+          "id": "opt_2",
+          "text": "سلالة هان (Han)"
+        },
+        {
+          "id": "opt_3",
+          "text": "سلالة تانغ (Tang)"
+        },
+        {
+          "id": "opt_4",
+          "text": "سلالة مينغ (Ming)"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "حكمت سلالة تشو الصينية نحو 790 عاماً (1046 ق.م - 256 ق.م).",
+      "sourceReference": "أطلس تاريخ العالم القديم",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sh_08",
+      "categoryId": "social_history",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "في أي مدينة أندلسية يقع قصر الحمراء الشهير؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "غرناطة"
+        },
+        {
+          "id": "opt_2",
+          "text": "قرطبة"
+        },
+        {
+          "id": "opt_3",
+          "text": "إشبيلية"
+        },
+        {
+          "id": "opt_4",
+          "text": "طليطلة"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "بناه بنو الأحمر ملوك مملكة غرناطة في القرن الثالث عشر الميلادي.",
+      "sourceReference": "نفح الطيب للمقري",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sh_09",
+      "categoryId": "social_history",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "من كان أول رئيس لمنظمة التحرير الفلسطينية عند تأسيسها عام 1964؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "أحمد الشقيري"
+        },
+        {
+          "id": "opt_2",
+          "text": "ياسر عرفات"
+        },
+        {
+          "id": "opt_3",
+          "text": "يحيى حمودة"
+        },
+        {
+          "id": "opt_4",
+          "text": "جورج حبش"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "ترأس أحمد الشقيري اللجنة التنفيذية الأولى لمنظمة التحرير حتى عام 1967.",
+      "sourceReference": "مذكرات أحمد الشقيري",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sh_10",
+      "categoryId": "social_history",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "ما هي أقدم عاصمة مأهولة بالسكان بشكل مستمر في العالم؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "دمشق"
+        },
+        {
+          "id": "opt_2",
+          "text": "أثينا"
+        },
+        {
+          "id": "opt_3",
+          "text": "روما"
+        },
+        {
+          "id": "opt_4",
+          "text": "صنعاء"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "تعتبر دمشق أقدم عاصمة مأهولة دون انقطاع وتعود آثارها لأكثر من 10 آلاف عام.",
+      "sourceReference": "سجلات اليونسكو للتراث العالمي",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sh_11",
+      "categoryId": "social_history",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "ما هو الاسم القديم للبحر الأحمر في العصور الإغريقية والرومانية؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "بحر إريثريا"
+        },
+        {
+          "id": "opt_2",
+          "text": "بحر القلزم"
+        },
+        {
+          "id": "opt_3",
+          "text": "بحر التيثس"
+        },
+        {
+          "id": "opt_4",
+          "text": "بحر فارس"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "أطلق عليه الإغريق بحر إريثريا (Erythraean Sea)، بينما عُرف لاحقاً عند العرب ببحر القلزم.",
+      "sourceReference": "الجغرافيا التاريخية القديمة",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sh_12",
+      "categoryId": "social_history",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "من هو الرحالة العربي الشهير الملقب بـ «أمير الرحالين المسلمين»؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "ابن بطوطة"
+        },
+        {
+          "id": "opt_2",
+          "text": "ابن جبير"
+        },
+        {
+          "id": "opt_3",
+          "text": "الإدريسي"
+        },
+        {
+          "id": "opt_4",
+          "text": "المسعودي"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "ابن بطوطة الطنجي طاف آسيا وإفريقيا وأوروبا على مدى نحو 30 عاماً.",
+      "sourceReference": "تحفة النظار في غرائب الأمصار",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sh_13",
+      "categoryId": "social_history",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "في أي سنة تم تأميم قناة السويس في مصر؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "1956"
+        },
+        {
+          "id": "opt_2",
+          "text": "1952"
+        },
+        {
+          "id": "opt_3",
+          "text": "1967"
+        },
+        {
+          "id": "opt_4",
+          "text": "1973"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "أعلن جمال عبد الناصر تأميم قناة السويس في 26 يوليو 1956 من ميدان المنشية بالإسكندرية.",
+      "sourceReference": "وثائق الثورة المصرية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sh_14",
+      "categoryId": "social_history",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "أي مضيق يربط بين البحر الأبيض المتوسط والمحيط الأطلسي؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "مضيق جبل طارق"
+        },
+        {
+          "id": "opt_2",
+          "text": "مضيق باب المندب"
+        },
+        {
+          "id": "opt_3",
+          "text": "مضيق هرمز"
+        },
+        {
+          "id": "opt_4",
+          "text": "مضيق البوسفور"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "مضيق جبل طارق هو المعبر البحري الفاصل بين شبه الجزيرة الإيبيرية وشمال إفريقيا.",
+      "sourceReference": "أطلس الجغرافيا العالمية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sh_15",
+      "categoryId": "social_history",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "ما هي المدينة العراقية التي بنى فيها الخليفة المعتصم بالله عاصمته الجديدة؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "سامراء"
+        },
+        {
+          "id": "opt_2",
+          "text": "واسط"
+        },
+        {
+          "id": "opt_3",
+          "text": "الحلة"
+        },
+        {
+          "id": "opt_4",
+          "text": "الموصل"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "بناها المعتصم سنة 221 هـ وجعلها مقراً لجيشه وعاصمة للدولة العباسية لعقود.",
+      "sourceReference": "تاريخ اليعقوبي",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sh_16",
+      "categoryId": "social_history",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "ما هي العملة التي سكها الخليفة عبد الملك بن مروان لتكون أول عملة إسلامية خالصة؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "الدينار الذهبي الأموي"
+        },
+        {
+          "id": "opt_2",
+          "text": "الدرهم الساساني"
+        },
+        {
+          "id": "opt_3",
+          "text": "السوليدوس البيزنطي"
+        },
+        {
+          "id": "opt_4",
+          "text": "الفلس النحاسي"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "سك عبد الملك الدينار المعرب سنة 77هـ واستبدل الصور والصلبان بالشهادتين.",
+      "sourceReference": "النقود الإسلامية - عبد الرحمن فهمي",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sh_17",
+      "categoryId": "social_history",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "ما هي الإمبراطورية التي أنهى حكمها السلطان محمد الفاتح بفتح القسطنطينية عام 1453م؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "الإمبراطورية البيزنطية"
+        },
+        {
+          "id": "opt_2",
+          "text": "الإمبراطورية الرومانية الغربية"
+        },
+        {
+          "id": "opt_3",
+          "text": "إمبراطورية طرابزون"
+        },
+        {
+          "id": "opt_4",
+          "text": "الإمبراطورية الروسية"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "سقطت الإمبراطورية الرومانية الشرقية (البيزنطية) نهائياً بسقوط القسطنطينية عام 1453م.",
+      "sourceReference": "تاريخ الدولة العثمانية - يلماز أوزتونا",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sh_18",
+      "categoryId": "social_history",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "من هو العالم المسلم مؤسس علم الاجتماع ومؤلف كتاب العبر؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "ابن خلدون"
+        },
+        {
+          "id": "opt_2",
+          "text": "ابن رشد"
+        },
+        {
+          "id": "opt_3",
+          "text": "الفارابي"
+        },
+        {
+          "id": "opt_4",
+          "text": "الكندي"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "عبد الرحمن بن خلدون الحضرمي وضع أسس العمران البشري وعلم الاجتماع في مقدمته الشهيرة.",
+      "sourceReference": "مقدمة ابن خلدون",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sh_19",
+      "categoryId": "social_history",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "ما هي الدولة الإفريقية الوحيدة التي لم تخضع للاستعمار الأوروبي في القرن التاسع عشر؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "إثيوبيا"
+        },
+        {
+          "id": "opt_2",
+          "text": "نيجيريا"
+        },
+        {
+          "id": "opt_3",
+          "text": "كينيا"
+        },
+        {
+          "id": "opt_4",
+          "text": "السنغال"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "انتصرت إثيوبيا على إيطاليا في معركة عدوة عام 1896 وحافظت على استقلالها.",
+      "sourceReference": "تاريخ إفريقيا الحديث",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sh_20",
+      "categoryId": "social_history",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "أين تقع قلعة الحصن التاريخية المصنفة ضمن التراث العالمي لليونسكو؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "سوريا"
+        },
+        {
+          "id": "opt_2",
+          "text": "الأردن"
+        },
+        {
+          "id": "opt_3",
+          "text": "لبنان"
+        },
+        {
+          "id": "opt_4",
+          "text": "فلسطين"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "تقع قلعة الحصن في محافظة حمص بسوريا وتعد من أروع القلاع القروسطية.",
+      "sourceReference": "موقع اليونسكو للتراث العالمي",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "rl_01",
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "إذا كان عمر الأب 40 سنة وعمر ابنه 10 سنوات، بعد كم سنة يصبح عمر الأب مثلي عمر الابن؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "بعد 20 سنة"
+        },
+        {
+          "id": "opt_2",
+          "text": "بعد 15 سنة"
+        },
+        {
+          "id": "opt_3",
+          "text": "بعد 25 سنة"
+        },
+        {
+          "id": "opt_4",
+          "text": "بعد 30 سنة"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "بعد 20 سنة يصبح عمر الأب 60 والابن 30، و60 = 2 × 30.",
+      "sourceReference": "مسائل الحساب الجبري",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "rl_02",
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "ما هو الرقم الذي إذا ضُرب في أي رقم آخر ظل الناتج كما هو إذا جمعت أرقامه؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "الرقم 9"
+        },
+        {
+          "id": "opt_2",
+          "text": "الرقم 5"
+        },
+        {
+          "id": "opt_3",
+          "text": "الرقم 7"
+        },
+        {
+          "id": "opt_4",
+          "text": "الرقم 3"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "مجموع خانات مضاعفات الرقم 9 دائماً ما يؤول إلى 9 (مثل 9×8=72 و 7+2=9).",
+      "sourceReference": "خصائص الأعداد في الرياضيات",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "rl_03",
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "ما هو الحد التالي في المتتالية المنطقية: 2، 6، 12، 20، 30، ...؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "42"
+        },
+        {
+          "id": "opt_2",
+          "text": "40"
+        },
+        {
+          "id": "opt_3",
+          "text": "36"
+        },
+        {
+          "id": "opt_4",
+          "text": "48"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "الفروق تتزايد بالأعداد الزوجية (+4، +6، +8، +10، ثم +12)، و 30 + 12 = 42.",
+      "sourceReference": "المتتاليات الحسابية والمنطقية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "rl_04",
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "لدينا 5 آلات تنتج 5 قطع في 5 دقائق، كم دقيقة تحتاج 100 آلة لإنتاج 100 قطعة؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "5 دقائق"
+        },
+        {
+          "id": "opt_2",
+          "text": "100 دقيقة"
+        },
+        {
+          "id": "opt_3",
+          "text": "20 دقيقة"
+        },
+        {
+          "id": "opt_4",
+          "text": "50 دقيقة"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "كل آلة تنتج قطعة واحدة في 5 دقائق، وبالتالي 100 آلة تعمل معاً تنتج 100 قطعة في نفس الـ 5 دقائق.",
+      "sourceReference": "اختبارات التفكير المنطقي الكلاسيكية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "rl_05",
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "ما الشيء الذي يملك عيناً واحدة ولكنه لا يستطيع الرؤية بها مطلقاً؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "الإبرة"
+        },
+        {
+          "id": "opt_2",
+          "text": "الإعصار"
+        },
+        {
+          "id": "opt_3",
+          "text": "البطاطس"
+        },
+        {
+          "id": "opt_4",
+          "text": "المشبك"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "عين الإبرة هي الثقب الذي يدخل فيه الخيط.",
+      "sourceReference": "الأحاجي اللغوية العربية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "rl_06",
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "إذا تجمد الماء وتحول إلى جليد، فإن حجمه:",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "يزداد بنحو 9%"
+        },
+        {
+          "id": "opt_2",
+          "text": "ينقص بنحو 9%"
+        },
+        {
+          "id": "opt_3",
+          "text": "يبقى ثابتاً"
+        },
+        {
+          "id": "opt_4",
+          "text": "يتضاعف"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "شذوذ الماء يجعل جزيئاته تتباعد في بنية بلورية سداسية عند التجلد، فيزداد حجمه وتقل كثافته فيطفو.",
+      "sourceReference": "الفيزياء العامة للكليات",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "rl_07",
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "في سباق جري، إذا تجاوزت المتسابق صاحب المركز الثاني، فما هو مركزك الجديد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "المركز الثاني"
+        },
+        {
+          "id": "opt_2",
+          "text": "المركز الأول"
+        },
+        {
+          "id": "opt_3",
+          "text": "المركز الثالث"
+        },
+        {
+          "id": "opt_4",
+          "text": "قبل الأخير"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "بأخذ مكان صاحب المركز الثاني تصبح أنت في المركز الثاني، ويبقى الأول متقدماً عليك.",
+      "sourceReference": "ألغاز التفكير السريع",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "rl_08",
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "كم حرفاً يتكون منه اسم الشهر الذي يحتوي على 28 يوماً؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "كل الشهور تحتوي على 28 يوماً"
+        },
+        {
+          "id": "opt_2",
+          "text": "فبراير فقط وله 6 أحرف"
+        },
+        {
+          "id": "opt_3",
+          "text": "4 أحرف"
+        },
+        {
+          "id": "opt_4",
+          "text": "8 أحرف"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "جميع شهور السنة الميلادية الـ 12 تحتوي على 28 يوماً وأكثر.",
+      "sourceReference": "ألغاز الخداع اللفظي والمنطق",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "rl_09",
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "ما هو الرقم الذي يكمل النمط: 1، 1، 2، 3، 5، 8، 13، ...؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "21"
+        },
+        {
+          "id": "opt_2",
+          "text": "19"
+        },
+        {
+          "id": "opt_3",
+          "text": "20"
+        },
+        {
+          "id": "opt_4",
+          "text": "24"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "متتالية فيبوناتشي؛ كل حد يساوي مجموع الحدين السابقين له (8 + 13 = 21).",
+      "sourceReference": "متتالية فيبوناتشي الرياضية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "rl_10",
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "قطار كهربائي يسير من الشمال إلى الجنوب، إلى أي اتجاه يتطاير دخانه؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "القطار الكهربائي لا ينتج دخاناً"
+        },
+        {
+          "id": "opt_2",
+          "text": "إلى الشمال"
+        },
+        {
+          "id": "opt_3",
+          "text": "إلى الجنوب"
+        },
+        {
+          "id": "opt_4",
+          "text": "إلى الشرق"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "القطارات الكهربائية تعمل بالطاقة الكهربائية ولا ينبعث منها دخان.",
+      "sourceReference": "ألغاز الانتباه والتفكير البديهي",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "rl_11",
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "كم عدد المثلثات المتطابقة الأضلاع الصغيرة الموجودة داخل مثلث أكبر تم تقسيم كل ضلع فيه إلى 3 أجزاء متساوية؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "9 مثلثات"
+        },
+        {
+          "id": "opt_2",
+          "text": "6 مثلثات"
+        },
+        {
+          "id": "opt_3",
+          "text": "8 مثلثات"
+        },
+        {
+          "id": "opt_4",
+          "text": "12 مثلثاً"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "عدد المثلثات الصغيرة في شبكة مثلثة بقاعدة n هو n^2، و 3^2 = 9.",
+      "sourceReference": "الهندسة الرياضية التوافقية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "rl_12",
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "شيء يمشي بأربع أرجل في الصباح، وبرجلين في الظهيرة، وبثلاث أرجل في المساء، فما هو؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "الإنسان"
+        },
+        {
+          "id": "opt_2",
+          "text": "الظل"
+        },
+        {
+          "id": "opt_3",
+          "text": "الشمس"
+        },
+        {
+          "id": "opt_4",
+          "text": "الوقت"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "لغز أبو الهول الكلاسيكي؛ يحبو طفلاً، ويمشي شاباً، ويتوكأ على عصا شيخاً.",
+      "sourceReference": "أساطير الألغاز الكلاسيكية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "rl_13",
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "إذا كان معك 8 كرات متماثلة ظاهرياً وواحدة منها أثقل قليلاً من البقية، فما أقل عدد وزنات بميزان كفتين لاكتشافها حتماً؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "وزنتان فقط"
+        },
+        {
+          "id": "opt_2",
+          "text": "3 وزنات"
+        },
+        {
+          "id": "opt_3",
+          "text": "4 وزنات"
+        },
+        {
+          "id": "opt_4",
+          "text": "وزنة واحدة"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "نقسم إلى 3 و3 و2، الوزنة الأولى تحدد المجموعة، والوزنة الثانية تحدد الكرة تحديداً.",
+      "sourceReference": "مسائل الميزان المنطقية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "rl_14",
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "كم بيضة يستطيع رجل قوي أن يأكلها على معدة فارغة تماماً؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "بيضة واحدة فقط"
+        },
+        {
+          "id": "opt_2",
+          "text": "10 بيضات"
+        },
+        {
+          "id": "opt_3",
+          "text": "5 بيضات"
+        },
+        {
+          "id": "opt_4",
+          "text": "لا حدود لها"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "بعد أكل البيضة الأولى لم تعد معدته فارغة.",
+      "sourceReference": "طرائف الألغاز المنطقية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "rl_15",
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "ما هو حاصل قسمة نصف العدد 100 على نصف الرقم 2؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "50"
+        },
+        {
+          "id": "opt_2",
+          "text": "25"
+        },
+        {
+          "id": "opt_3",
+          "text": "100"
+        },
+        {
+          "id": "opt_4",
+          "text": "10"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "نصف الـ 100 = 50، ونصف الـ 2 = 1، وقسمة 50 على 1 = 50.",
+      "sourceReference": "الحساب الذهني السريع",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "rl_16",
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "شيء إذا أخذت منه كَبُر، وإذا أضفت إليه صَغُر، فما هو؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "الحفرة"
+        },
+        {
+          "id": "opt_2",
+          "text": "النار"
+        },
+        {
+          "id": "opt_3",
+          "text": "العمر"
+        },
+        {
+          "id": "opt_4",
+          "text": "الجرح"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "كلما أخذت تراباً من الحفرة اتسعت وكبرت، وإذا أعدت التراب إليها صغرت وامتلات.",
+      "sourceReference": "الأمثال والأحاجي الشعبية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "rl_17",
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "عقرب الساعات وعقرب الدقائق يلتقيان في الساعة 12:00، كم مرة يلتقيان في 12 ساعة متتالية؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "11 مرة"
+        },
+        {
+          "id": "opt_2",
+          "text": "12 مرة"
+        },
+        {
+          "id": "opt_3",
+          "text": "10 مرات"
+        },
+        {
+          "id": "opt_4",
+          "text": "24 مرة"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "بسبب دوران عقرب الساعات، تفقد الدورة الواحدة نقطة التقاء، فيلتقيان 11 مرة في 12 ساعة و22 مرة في 24 ساعة.",
+      "sourceReference": "حساب حركة عقارب الساعات",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "rl_18",
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "ما هو الشيء الذي يستطيع أن يملأ غرفة كاملة دون أن يشغل أي حيز مادي فيها؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "الضوء"
+        },
+        {
+          "id": "opt_2",
+          "text": "الهواء"
+        },
+        {
+          "id": "opt_3",
+          "text": "الدخان"
+        },
+        {
+          "id": "opt_4",
+          "text": "الصوت"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "ضوء المصباح يضيء ويملأ كل زاوية في الغرفة دون أن يزاحم أي مادة ملموسة.",
+      "sourceReference": "ألغاز الإدراك الكلاسيكية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "rl_19",
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "إذا كان مجموع عمري أحمد وخالد 35 سنة، وكان أحمد يكبر خالد بـ 5 سنوات، فكم عمر خالد؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "15 سنة"
+        },
+        {
+          "id": "opt_2",
+          "text": "20 سنة"
+        },
+        {
+          "id": "opt_3",
+          "text": "10 سنوات"
+        },
+        {
+          "id": "opt_4",
+          "text": "17 سنة"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "نطرح الفرق: 35 - 5 = 30، ثم نقسم على 2: 30 ÷ 2 = 15 سنة عمر خالد (وعمر أحمد 20).",
+      "sourceReference": "المعادلات الخطية في الجبر",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "rl_20",
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "ما الكلمة التي تُنطق خاطئة دائماً في كل قواميس اللغة العربية؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "كلمة «خاطئة»"
+        },
+        {
+          "id": "opt_2",
+          "text": "كلمة «مستحيل»"
+        },
+        {
+          "id": "opt_3",
+          "text": "كلمة «لحن»"
+        },
+        {
+          "id": "opt_4",
+          "text": "كلمة «خطأ»"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "تُنطق كلمة «خاطئة» بلفظها الدال على معنى الخطأ في جميع المعاجم.",
+      "sourceReference": "الألغاز اللغوية البلاغية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "mv_01",
+      "categoryId": "movies",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "من أخرج فيلم الخيال العلمي الملحمي «Interstellar» عام 2014؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "كريستوفر نولان"
+        },
+        {
+          "id": "opt_2",
+          "text": "ستيفن سبيلبرغ"
+        },
+        {
+          "id": "opt_3",
+          "text": "دينيس فيلنوف"
+        },
+        {
+          "id": "opt_4",
+          "text": "جيمس كاميرون"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "فيلم Interstellar من إخراج وتأليف كريستوفر نولان بمشاركة شقيقه جوناثان.",
+      "sourceReference": "قاعدة بيانات الأفلام IMDb",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "mv_02",
+      "categoryId": "movies",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "أي فيلم فاز بجائزة الأوسكار لأفضل فيلم في النسخة الـ 92 عام 2020 ليكون أول فيلم غير إنجليزي يحققها؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "Parasite"
+        },
+        {
+          "id": "opt_2",
+          "text": "1917"
+        },
+        {
+          "id": "opt_3",
+          "text": "Roma"
+        },
+        {
+          "id": "opt_4",
+          "text": "The Irishman"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "الفيلم الكوري الجنوبي طفيلي (Parasite) للمخرج بونغ جون هو حقق التاريخ بفوزه.",
+      "sourceReference": "سجلات أكاديمية الأوسكار الرسمية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "mv_03",
+      "categoryId": "movies",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "من جسد شخصية «العراب» فيتو كورليوني في الجزء الأول من ثلاثية The Godfather عام 1972؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "مارلون براندو"
+        },
+        {
+          "id": "opt_2",
+          "text": "آل باتشينو"
+        },
+        {
+          "id": "opt_3",
+          "text": "روبرت دي نيرو"
+        },
+        {
+          "id": "opt_4",
+          "text": "جيمس كان"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "أدى مارلون براندو الدور ونال عنه أوسكار أفضل ممثل.",
+      "sourceReference": "تاريخ السينما العالمية - معهد الفيلم الأمريكي",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "mv_04",
+      "categoryId": "movies",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "ما اسم فيلم الرسوم المتحركة الذي تدور أحداثه حول السمكة المهرجة مارلين وبحثه عن ابنه؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "Finding Nemo"
+        },
+        {
+          "id": "opt_2",
+          "text": "Shark Tale"
+        },
+        {
+          "id": "opt_3",
+          "text": "The Little Mermaid"
+        },
+        {
+          "id": "opt_4",
+          "text": "Moana"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "فيلم بيكسار الشهير البحث عن نيمو صدر عام 2003.",
+      "sourceReference": "أرشيف استوديوهات بيكسار",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "mv_05",
+      "categoryId": "movies",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "من هو المخرج العربي الذي ترشح فيلمه «عمر» للأوسكار كأفضل فيلم أجنبي عام 2014؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "هاني أبو أسعد"
+        },
+        {
+          "id": "opt_2",
+          "text": "زياد دويري"
+        },
+        {
+          "id": "opt_3",
+          "text": "إيليا سليمان"
+        },
+        {
+          "id": "opt_4",
+          "text": "نادين لبكي"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "المخرج الفلسطيني هاني أبو أسعد ترشح للأوسكار عن فيلمي «الجنة الآن» و«عمر».",
+      "sourceReference": "قائمة ترشيحات الأوسكار الرسمية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "mv_06",
+      "categoryId": "movies",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "ما الفيلم الكلاسيكي الذي يُعد الأول تاريخياً في تصنيف أفضل 250 فيلماً على موقع IMDb؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "The Shawshank Redemption"
+        },
+        {
+          "id": "opt_2",
+          "text": "The Godfather"
+        },
+        {
+          "id": "opt_3",
+          "text": "The Dark Knight"
+        },
+        {
+          "id": "opt_4",
+          "text": "12 Angry Men"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "فيلم الخلاص من شاوشانك (1994) بطولة تيم روبنز ومورغان فريمان يتصدر القائمة بتقييم 9.3.",
+      "sourceReference": "موقع IMDb Top 250",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "mv_07",
+      "categoryId": "movies",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "من ألف الموسيقى التصويرية الخالدة لفيلم «The Good, the Bad and the Ugly»؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "إنيو موريكوني"
+        },
+        {
+          "id": "opt_2",
+          "text": "هانز زيمر"
+        },
+        {
+          "id": "opt_3",
+          "text": "جون ويليامز"
+        },
+        {
+          "id": "opt_4",
+          "text": "هوارد شور"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "المؤلف الموسيقي الإيطالي العبقري إنيو موريكوني صاغ لحن الفيلم الأشهر في سينما الويسترن.",
+      "sourceReference": "أكاديمية السينما الإيطالية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "mv_08",
+      "categoryId": "movies",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "أي ممثل أدى دور الجوكر في فيلم «The Dark Knight» عام 2008 ونال الأوسكار بعد وفاته؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "هيث ليدجر"
+        },
+        {
+          "id": "opt_2",
+          "text": "خواكين فينيكس"
+        },
+        {
+          "id": "opt_3",
+          "text": "جاك نيكلسون"
+        },
+        {
+          "id": "opt_4",
+          "text": "جاريد ليتو"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "قدم هيث ليدجر أداءً أيقونياً ونال أوسكار أفضل ممثل مساعد عام 2009.",
+      "sourceReference": "أرشيف الأوسكار 2009",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "mv_09",
+      "categoryId": "movies",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "ما اسم الفيلم المصري الكلاسيكي الذي أخرجه يوسف شاهين وعُرض في مهرجان كان عام 1970؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "الأرض"
+        },
+        {
+          "id": "opt_2",
+          "text": "باب الحديد"
+        },
+        {
+          "id": "opt_3",
+          "text": "المصير"
+        },
+        {
+          "id": "opt_4",
+          "text": "الناصر صلاح الدين"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "فيلم «الأرض» المقتبس عن رواية عبد الرحمن الشرقاوي يعد من أعظم أفلام السينما العربية.",
+      "sourceReference": "أرشيف مهرجان كان السينمائي 1970",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "mv_10",
+      "categoryId": "movies",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "ما هو الفيلم الأكثر حصداً لجوائز الأوسكار في التاريخ مناصفة مع تيتانيك وبين هور (11 جائزة)؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "The Lord of the Rings: The Return of the King"
+        },
+        {
+          "id": "opt_2",
+          "text": "Avatar"
+        },
+        {
+          "id": "opt_3",
+          "text": "La La Land"
+        },
+        {
+          "id": "opt_4",
+          "text": "Gladiator"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "سيد الخواتم: عودة الملك (2003) فاز بجميع ترشيحاته الـ 11 للأوسكار.",
+      "sourceReference": "موسوعة غينيس للأرقام القياسية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "mv_11",
+      "categoryId": "movies",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "من كتب الموسيقى التصويرية الأسطورية لسلسلة أفلام «حرب النجوم» و«هاري بوتر»؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "جون ويليامز"
+        },
+        {
+          "id": "opt_2",
+          "text": "هانز زيمر"
+        },
+        {
+          "id": "opt_3",
+          "text": "داني إلفمان"
+        },
+        {
+          "id": "opt_4",
+          "text": "آلان سيلفستري"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "جون ويليامز من أكثر الموسيقيين ترشحاً للأوسكار في التاريخ بنحو 54 ترشيحاً.",
+      "sourceReference": "أكاديمية الموسيقى الأمريكية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "mv_12",
+      "categoryId": "movies",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "من هو المخرج الشهير الملقب بـ «سيد التشويق» ومخرج فيلم Psycho (1960)؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "ألفريد هيتشكوك"
+        },
+        {
+          "id": "opt_2",
+          "text": "ستانلي كوبريك"
+        },
+        {
+          "id": "opt_3",
+          "text": "فرانسيس فورد كوبولا"
+        },
+        {
+          "id": "opt_4",
+          "text": "مارتن سكورسيزي"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "ألفريد هيتشكوك أسس قواعد سينما الرعب والتشويق النفسي.",
+      "sourceReference": "معهد الفيلم البريطاني BFI",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "mv_13",
+      "categoryId": "movies",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "ما هي أعلى إيرادات سينمائية لفيلم في تاريخ شباك التذاكر العالمي (دون احتساب التضخم)؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "Avatar (2009)"
+        },
+        {
+          "id": "opt_2",
+          "text": "Avengers: Endgame"
+        },
+        {
+          "id": "opt_3",
+          "text": "Titanic"
+        },
+        {
+          "id": "opt_4",
+          "text": "Star Wars: The Force Awakens"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "فيلم أفاتار لجيمس كاميرون يتصدر شباك التذاكر بنحو 2.92 مليار دولار.",
+      "sourceReference": "Box Office Mojo",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "mv_14",
+      "categoryId": "movies",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "ما اسم فيلم الرعب والخيال العلمي الكلاسيكي من بطولة سيغورني ويفر عام 1979؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "Alien"
+        },
+        {
+          "id": "opt_2",
+          "text": "Predator"
+        },
+        {
+          "id": "opt_3",
+          "text": "The Thing"
+        },
+        {
+          "id": "opt_4",
+          "text": "Blade Runner"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "أخرج فيلم Alien المخرج ريدلي سكوت وحقق نجاحاً ساحقاً وتأسست به شخصية إلين ريبلي.",
+      "sourceReference": "أرشيف السينما العالمية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "mv_15",
+      "categoryId": "movies",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "من فاز بجائزة السعفة الذهبية في مهرجان كان السينمائي لعام 1994 عن فيلم «Pulp Fiction»؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "كوينتن تارانتينو"
+        },
+        {
+          "id": "opt_2",
+          "text": "ديفيد لينش"
+        },
+        {
+          "id": "opt_3",
+          "text": "الأخوان كوين"
+        },
+        {
+          "id": "opt_4",
+          "text": "بول توماس أندرسون"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "نال كوينتن تارانتينو السعفة الذهبية لفيلمه الثاني خيال رخيص.",
+      "sourceReference": "موقع مهرجان كان السينمائي الرسمي",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "mv_16",
+      "categoryId": "movies",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "في سلسلة أفلام «The Matrix»، ما هو الاسم الحقيقي للشخصية التي يؤديها كيانو ريفز قبل أن يُلقب بـ Neo؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "توماس أندرسون"
+        },
+        {
+          "id": "opt_2",
+          "text": "جون ويك"
+        },
+        {
+          "id": "opt_3",
+          "text": "مورفيوس"
+        },
+        {
+          "id": "opt_4",
+          "text": "العميل سميث"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "كان يعمل مبرمجاً باسم توماس أندرسون قبل استيقاظه على يد مورفيوس.",
+      "sourceReference": "سيناريو فيلم The Matrix 1999",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "mv_17",
+      "categoryId": "movies",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "أي مخرج سينمائي أخرج فيلم الخيال العلمي الكلاسيكي «2001: A Space Odyssey» عام 1968؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "ستانلي كوبريك"
+        },
+        {
+          "id": "opt_2",
+          "text": "جورج لوكاس"
+        },
+        {
+          "id": "opt_3",
+          "text": "فريدريش مورناو"
+        },
+        {
+          "id": "opt_4",
+          "text": "ريدلي سكوت"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "ستانلي كوبريك تعاون مع الكاتب آرثر سي كلارك لإبداع هذه التحفة السينمائية.",
+      "sourceReference": "تاريخ السينما الحديثة",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "mv_18",
+      "categoryId": "movies",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "من أدى دور المحارب الروماني ماكسيموس في فيلم «Gladiator» عام 2000؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "راسل كرو"
+        },
+        {
+          "id": "opt_2",
+          "text": "خواكين فينيكس"
+        },
+        {
+          "id": "opt_3",
+          "text": "ميل غيبسون"
+        },
+        {
+          "id": "opt_4",
+          "text": "براد بيت"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "فاز راسل كرو بأوسكار أفضل ممثل عن دوره الأيقوني في المصارع.",
+      "sourceReference": "سجلات جوائز الأوسكار 2001",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "mv_19",
+      "categoryId": "movies",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "ما هو الفيلم اللبناني الذي ترشح لأوسكار أفضل فيلم أجنبي عام 2019 وأخرجته نادين لبكي؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "كفرناحوم"
+        },
+        {
+          "id": "opt_2",
+          "text": "كراميل (سكر بنات)"
+        },
+        {
+          "id": "opt_3",
+          "text": "وهلأ لوين؟"
+        },
+        {
+          "id": "opt_4",
+          "text": "القضية رقم 23"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "فيلم كفرناحوم فاز بجائزة لجنة التحكيم في كان وترشح للأوسكار في نفس العام.",
+      "sourceReference": "سجلات السينما اللبنانية والعالمية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "mv_20",
+      "categoryId": "movies",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "ما هي الجائزة الكبرى التي يمنحها مهرجان برلين السينمائي الدولي؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "الدب الذهبي"
+        },
+        {
+          "id": "opt_2",
+          "text": "الأسد الذهبي"
+        },
+        {
+          "id": "opt_3",
+          "text": "السعفة الذهبية"
+        },
+        {
+          "id": "opt_4",
+          "text": "الفهد الذهبي"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "الدب الذهبي هو الجائزة الكبرى في برلين، والأسد الذهبي في البندقية، والسعفة في كان.",
+      "sourceReference": "دليل المهرجانات السينمائية الدولية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sr_01",
+      "categoryId": "series",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "ما هي الشخصية الرئيسية التي يجسدها بريان كرانستون في المسلسل الشهير «Breaking Bad»؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "والتر وايت"
+        },
+        {
+          "id": "opt_2",
+          "text": "جيسي بينكمان"
+        },
+        {
+          "id": "opt_3",
+          "text": "سول غودمان"
+        },
+        {
+          "id": "opt_4",
+          "text": "هانك شريدر"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "والتر وايت مدرس الكيمياء الذي تحول إلى هايزنبرغ في عالم صناعة الميث.",
+      "sourceReference": "شبكة AMC التلفزيونية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sr_02",
+      "categoryId": "series",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "في مسلسل «Game of Thrones»، ما هو شعار عائلة ستارك في وينترفيل؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "الشتاء قادم (Winter is Coming)"
+        },
+        {
+          "id": "opt_2",
+          "text": "نسمع زئيرنا (Hear Me Roar)"
+        },
+        {
+          "id": "opt_3",
+          "text": "نار ودم (Fire and Blood)"
+        },
+        {
+          "id": "opt_4",
+          "text": "لنا الغضب (Ours is the Fury)"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "شعار عائلة ستارك هو Winter is Coming ورمزهم الذئب الرهيب (Direwolf).",
+      "sourceReference": "روايات أغنية الجليد والنار - جورج آر مارتن",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sr_03",
+      "categoryId": "series",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "من جسد دور صقر قريش (عبد الرحمن الداخل) في المسلسل التاريخي السوري الشهير عام 2002؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "جمال سليمان"
+        },
+        {
+          "id": "opt_2",
+          "text": "تيم حسن"
+        },
+        {
+          "id": "opt_3",
+          "text": "باسم ياخور"
+        },
+        {
+          "id": "opt_4",
+          "text": "سلوم حداد"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "أدى جمال سليمان الدور بإتقان في المسلسل الذي أخرجه حاتم علي وكتبه وليد سيف.",
+      "sourceReference": "أرشيف الدراما السورية التاريخية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sr_04",
+      "categoryId": "series",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "ما اسم المقهى الشهير الذي كان يجتمع فيه الأصدقاء في المسلسل الكوميدي «Friends»؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "Central Perk"
+        },
+        {
+          "id": "opt_2",
+          "text": "Monk's Diner"
+        },
+        {
+          "id": "opt_3",
+          "text": "MacLaren's Pub"
+        },
+        {
+          "id": "opt_4",
+          "text": "Luke's Diner"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "سنترال بيرك هو المقهى الأيقوني في نيويورك الذي التقى فيه أبطال فريندز طوال 10 مواسم.",
+      "sourceReference": "وارنر براذرز برودكشنز",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sr_05",
+      "categoryId": "series",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "في مسلسل الخيال العلمي الألماني «Dark»، ما هي المدة الزمنية الدورية التي تتكرر بين الحقب الزمنية؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "33 سنة"
+        },
+        {
+          "id": "opt_2",
+          "text": "25 سنة"
+        },
+        {
+          "id": "opt_3",
+          "text": "50 سنة"
+        },
+        {
+          "id": "opt_4",
+          "text": "11 سنة"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "تعتمد دورة السفر عبر الزمن في مدينة ويندن على دورة الـ 33 عاماً الشمسية القمرية.",
+      "sourceReference": "سجلات نتفليكس الرسمية للمسلسل",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sr_06",
+      "categoryId": "series",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "من هو بطل مسلسل «Peaky Blinders» الذي يقود عصابة برمنغهام الإنجليزية؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "توماس شيلبي"
+        },
+        {
+          "id": "opt_2",
+          "text": "آرثر شيلبي"
+        },
+        {
+          "id": "opt_3",
+          "text": "ألفي سولومونز"
+        },
+        {
+          "id": "opt_4",
+          "text": "مايكل غراي"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "جسد النجم كيليان ميرفي شخصية تومي شيلبي على مدار ستة مواسم نالت شهرة عالمية.",
+      "sourceReference": "هيئة الإذاعة البريطانية BBC",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sr_07",
+      "categoryId": "series",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "ما اسم المسلسل الكويتي التراثي الشهير الذي عُرض عام 1977 من بطولة عبد الحسين عبد الرضا وخالد النفيسي؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "درب الزلق"
+        },
+        {
+          "id": "opt_2",
+          "text": "الأقدار"
+        },
+        {
+          "id": "opt_3",
+          "text": "خرج ولم يعد"
+        },
+        {
+          "id": "opt_4",
+          "text": "على الدنيا السلام"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "مسلسل درب الزلق يعتبر علامة فارقة وأعظم عمل كوميدي تلفزيوني في تاريخ الدراما الخليجية.",
+      "sourceReference": "تاريخ تلفزيون الكويت الرسمي",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sr_08",
+      "categoryId": "series",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "ما اسم المفتش العبقري غريب الأطوار في المسلسل البريطاني الشهير «Sherlock»؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "بينديكت كمبرباتش"
+        },
+        {
+          "id": "opt_2",
+          "text": "مارتن فريمان"
+        },
+        {
+          "id": "opt_3",
+          "text": "أندرو سكوت"
+        },
+        {
+          "id": "opt_4",
+          "text": "مارك جاتس"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "أدى بينديكت كمبرباتش دور شرلوك هولمز المعاصر رفقة جون واطسون.",
+      "sourceReference": "سجلات جوائز الإيمي",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sr_09",
+      "categoryId": "series",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "في مسلسل الدراما والمافيا «The Sopranos»، ما هي مهنة الطبيبة التي يلجأ إليها توني سوبرانو للعلاج النفسي؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "طبيبة نفسية (د. جينيفر ميلفي)"
+        },
+        {
+          "id": "opt_2",
+          "text": "طبيبة قلب"
+        },
+        {
+          "id": "opt_3",
+          "text": "محامية دفاع"
+        },
+        {
+          "id": "opt_4",
+          "text": "محاسبة مالية"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "كان توني سوبرانو يراجع الدكتورة جينيفر ميلفي سراً لعلاج نوبات الهلع.",
+      "sourceReference": "شبكة HBO",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sr_10",
+      "categoryId": "series",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "ما اسم المسلسل الإسباني الشهير الذي يدور حول البروفيسور وخطة السطو على دار سك العملة الملكية؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "La Casa de Papel"
+        },
+        {
+          "id": "opt_2",
+          "text": "Vis a Vis"
+        },
+        {
+          "id": "opt_3",
+          "text": "Elite"
+        },
+        {
+          "id": "opt_4",
+          "text": "Lupin"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "مسلسل لا كاسا دي بابيل (البروفيسور) حقق انتشاراً قياسياً حول العالم.",
+      "sourceReference": "قاعدة بيانات الأفلام والمسلسلات IMDb",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sr_11",
+      "categoryId": "series",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "من كتب سيناريو ملحمة «التغريبة الفلسطينية» التي أخرجها الراحل حاتم علي عام 2004؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "وليد سيف"
+        },
+        {
+          "id": "opt_2",
+          "text": "ممدوح عدوان"
+        },
+        {
+          "id": "opt_3",
+          "text": "حسن م. يوسف"
+        },
+        {
+          "id": "opt_4",
+          "text": "غسان كنفاني"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "كتب الدكتور وليد سيف نص التغريبة الفلسطينية ليصبح من أهم أعمال الدراما العربية في التاريخ.",
+      "sourceReference": "سجلات الإنتاج الدرامي السوري",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sr_12",
+      "categoryId": "series",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "في مسلسل «Better Call Saul»، ما هو الاسم الحقيقي للمحامي سول غودمان؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "جيمي ماكغيل"
+        },
+        {
+          "id": "opt_2",
+          "text": "تشاك ماكغيل"
+        },
+        {
+          "id": "opt_3",
+          "text": "هوارد هاملين"
+        },
+        {
+          "id": "opt_4",
+          "text": "كيم ويكسلر"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "اسمه الحقيقي جيمس مورغان (جيمي) ماكغيل واختار اسم سول غودمان مقتبساً من \"It's all good, man\".",
+      "sourceReference": "شبكة AMC",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sr_13",
+      "categoryId": "series",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "ما هي الشركة التي يدور حولها الصراع العائلي في مسلسل الدراما «Succession»؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "Waystar Royco"
+        },
+        {
+          "id": "opt_2",
+          "text": "Ewing Oil"
+        },
+        {
+          "id": "opt_3",
+          "text": "Dunder Mifflin"
+        },
+        {
+          "id": "opt_4",
+          "text": "Pied Piper"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "شركة ويستار رووكو الإعلامية والترفيهية التي يقودها لوغان روي.",
+      "sourceReference": "شبكة HBO الرسمية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sr_14",
+      "categoryId": "series",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "ما اسم البلدة الخيالية في ولاية إنديانا التي تجري فيها أحداث مسلسل «Stranger Things»؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "هوكينز (Hawkins)"
+        },
+        {
+          "id": "opt_2",
+          "text": "ويندن (Winden)"
+        },
+        {
+          "id": "opt_3",
+          "text": "ريفرديل (Riverdale)"
+        },
+        {
+          "id": "opt_4",
+          "text": "كاسل روك (Castle Rock)"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "تجري أحداث المسلسل في بلدة هوكينز الخيالية وظاهرة العالم المقلوب (The Upside Down).",
+      "sourceReference": "نتفليكس ميديا سنتر",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sr_15",
+      "categoryId": "series",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "من جسد شخصية الزير سالم (المهلهل بن ربيعة) في المسلسل التاريخي الشهير عام 2000؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "سلوم حداد"
+        },
+        {
+          "id": "opt_2",
+          "text": "رفيق سبيعي"
+        },
+        {
+          "id": "opt_3",
+          "text": "جهاد سعد"
+        },
+        {
+          "id": "opt_4",
+          "text": "خالد تاجا"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "أدى سلوم حداد أحد أعظم أدواره التاريخية في مسلسل الزير سالم بإخراج حاتم علي.",
+      "sourceReference": "أرشيف المسلسلات العربية التاريخية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sr_16",
+      "categoryId": "series",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "ما هي الوظيفة التي يعمل بها جيم هالبرت ومايكل سكوت في مسلسل «The Office»؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "بيع الورق في شركة دندر ميفلين"
+        },
+        {
+          "id": "opt_2",
+          "text": "محامون في نيويورك"
+        },
+        {
+          "id": "opt_3",
+          "text": "مذيعون في إذاعة محلية"
+        },
+        {
+          "id": "opt_4",
+          "text": "أطباء في مستشفى سكرانتون"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "تدور أحداث المسلسل الكوميدي في فرع شركة دندر ميفلين لتوزيع الورق في سكرانتون.",
+      "sourceReference": "قناة NBC الأمريكية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sr_17",
+      "categoryId": "series",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "ما هو المسلسل الكوري القصير الذي حطم الرقم القياسي لأكثر المسلسلات مشاهدة على نتفليكس عام 2021؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "Squid Game (لعبة الحبار)"
+        },
+        {
+          "id": "opt_2",
+          "text": "All of Us Are Dead"
+        },
+        {
+          "id": "opt_3",
+          "text": "Crash Landing on You"
+        },
+        {
+          "id": "opt_4",
+          "text": "Kingdom"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "حقق مسلسل لعبة الحبار أكثر من 1.65 مليار ساعة مشاهدة في أول 28 يوماً من إطلاقه.",
+      "sourceReference": "إحصائيات نتفليكس الرسمية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sr_18",
+      "categoryId": "series",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "من هو المحقق الشهير في مسلسل الدراما والغموض «True Detective» الموسم الأول بجانب وودي هارلسون؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "ماثيو ماكونهي"
+        },
+        {
+          "id": "opt_2",
+          "text": "كريستيان بيل"
+        },
+        {
+          "id": "opt_3",
+          "text": "كولين فاريل"
+        },
+        {
+          "id": "opt_4",
+          "text": "ماهرشالا علي"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "قدم ماثيو ماكونهي شخصية المحقق راست كول ببراعة فلسفية فائقة.",
+      "sourceReference": "شبكة HBO",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sr_19",
+      "categoryId": "series",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "ما اسم المسلسل المصري الملحمي الكلاسيكي المكون من 5 أجزاء للكاتب أسامة أنور عكاشة؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "ليالي الحلمية"
+        },
+        {
+          "id": "opt_2",
+          "text": "رأفت الهجان"
+        },
+        {
+          "id": "opt_3",
+          "text": "المال والبنون"
+        },
+        {
+          "id": "opt_4",
+          "text": "زيزينيا"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "مسلسل ليالي الحلمية أخرجه إسماعيل عبد الحافظ ورصد تاريخ مصر الحديث عبر أجيال حي الحلمية.",
+      "sourceReference": "تاريخ التلفزيون المصري - ماسبيرو",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "sr_20",
+      "categoryId": "series",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "في مسلسل الرسوم الساخر «Rick and Morty»، ما هي العلاقة الأسرية بين ريك ومورتي؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "ريك هو جد مورتي"
+        },
+        {
+          "id": "opt_2",
+          "text": "ريك هو والد مورتي"
+        },
+        {
+          "id": "opt_3",
+          "text": "ريك هو عم مورتي"
+        },
+        {
+          "id": "opt_4",
+          "text": "صديقان من بعد زمني آخر"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "ريك سانشيز هو العالم العبقري وجد مورتي سميث من طرف والدته بيث.",
+      "sourceReference": "قناة أدفنتشر تايم وAdult Swim",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "an_01",
+      "categoryId": "anime",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "في أنيمي «Attack on Titan»، ما هو الاسم الحقيقي للعملاق الذي ورثه إيرين ييغر في البداية من والده؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "العملاق المهاجم (Attack Titan)"
+        },
+        {
+          "id": "opt_2",
+          "text": "العملاق المدرع"
+        },
+        {
+          "id": "opt_3",
+          "text": "العملاق الضخم"
+        },
+        {
+          "id": "opt_4",
+          "text": "عملاق الفك"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "ورث إيرين العملاق المهاجم (شينغيكي نو كيوجين) مع العملاق المؤسس من والده غريشا.",
+      "sourceReference": "مانغا هجوم العمالقة - هاجيمي إيساياما",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "an_02",
+      "categoryId": "anime",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "في أنيمي «One Piece»، ما هي فاكهة الشيطان التي أكلها مونكي دي لوفي؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "غومو غومو نو مي (نيكا)"
+        },
+        {
+          "id": "opt_2",
+          "text": "ميرا ميرا نو مي"
+        },
+        {
+          "id": "opt_3",
+          "text": "أوبي أوبي نو مي"
+        },
+        {
+          "id": "opt_4",
+          "text": "غورا غورا نو مي"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "فاكهة المطاط التي اتضح لاحقاً أنها فاكهة زون أسطورية (هيتو هيتو نو مي: نموذج نيكا).",
+      "sourceReference": "مانغا ون بيس - إييتشيرو أودا",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "an_03",
+      "categoryId": "anime",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "في أنيمي «Hunter x Hunter»، ما هو اسم رئيس جمعية الصيادين الـ 12 الذي واجه ملك النمل ميرويم؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "إسحاق نيتيرو"
+        },
+        {
+          "id": "opt_2",
+          "text": "جين فريكس"
+        },
+        {
+          "id": "opt_3",
+          "text": "بارستون هيل"
+        },
+        {
+          "id": "opt_4",
+          "text": "سيلفا زولديك"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "خاض الرئيس نيتيرو معركته الأسطورية واستخدم قدرة بوذا غوانيين ذو الـ 100 يد.",
+      "sourceReference": "مانغا هنتر x هنتر - يوشيهيرو توغاشي",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "an_04",
+      "categoryId": "anime",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "في أنيمي «Death Note»، ما هو الاسم المستعار الذي اتخذه المحقق العبقري المنافس لـ لايت ياغامي؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "L (إل)"
+        },
+        {
+          "id": "opt_2",
+          "text": "نير (Near)"
+        },
+        {
+          "id": "opt_3",
+          "text": "ميلو (Mello)"
+        },
+        {
+          "id": "opt_4",
+          "text": "ريوك (Ryuk)"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "المحقق العالمي L خاض صراع العقول التاريخي ضد كيرا (لايت ياغامي).",
+      "sourceReference": "مانغا مذكرة الموت - تسوغومي أوبا وتاكيشي أوباتا",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "an_05",
+      "categoryId": "anime",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "في أنيمي «Fullmetal Alchemist: Brotherhood»، ما هو القانون الأساسي الأول في علم الخيمياء؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "التبادل المتكافئ"
+        },
+        {
+          "id": "opt_2",
+          "text": "حفظ الطاقة"
+        },
+        {
+          "id": "opt_3",
+          "text": "التحول الذاتي"
+        },
+        {
+          "id": "opt_4",
+          "text": "الاندماج النووي"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "قانون التبادل المتكافئ ينص على أنه للحصول على شيء لا بد من التضحية بشيء له نفس القيمة.",
+      "sourceReference": "مانغا الخيميائي الفولاذي - هيرومو أراكاوا",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "an_06",
+      "categoryId": "anime",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "ما هي التقنية الشهيرة التي اخترعها الهوكاغي الرابع ميناتو وورثها ابنه ناروتو؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "الراسينغان (Rasengan)"
+        },
+        {
+          "id": "opt_2",
+          "text": "التشيدوري (Chidori)"
+        },
+        {
+          "id": "opt_3",
+          "text": "الأماتيراس (Amaterasu)"
+        },
+        {
+          "id": "opt_4",
+          "text": "الكيرين (Kirin)"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "ابتكر ميناتو ناميكازي تقنية الراسينغان في ثلاث سنوات، ثم طورها ناروتو إلى راسين شوريكين.",
+      "sourceReference": "مانغا ناروتو - ماساشي كيشيموتو",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "an_07",
+      "categoryId": "anime",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "في أنيمي «Demon Slayer»، ما هو أسلوب التنفس الأصلي الذي تفرعت منه جميع أساليب التنفس الأخرى؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "تنفس الشمس"
+        },
+        {
+          "id": "opt_2",
+          "text": "تنفس القمر"
+        },
+        {
+          "id": "opt_3",
+          "text": "تنفس اللهب"
+        },
+        {
+          "id": "opt_4",
+          "text": "تنفس الماء"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "تنفس الشمس ابتكره يوريتشي تسوغيكوني ومنه اشتقت سائر فنون التنفس لمقاتلة الشياطين.",
+      "sourceReference": "مانغا قاتل الشياطين - كويوهارو غوتوغي",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "an_08",
+      "categoryId": "anime",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "في أنيمي «Dragon Ball Z»، ما هو التحول الأسطوري الذي وصل إليه غوكو لأول مرة أثناء قتاله ضد فريزا؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "السوبر سايان الأول"
+        },
+        {
+          "id": "opt_2",
+          "text": "الكايوكين x20"
+        },
+        {
+          "id": "opt_3",
+          "text": "السوبر سايان غود"
+        },
+        {
+          "id": "opt_4",
+          "text": "الغريزة الفائقة"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "تحول غوكو إلى سوبر سايان بشعره الذهبي على كوكب ناميك بعد مقتل صديقه كوريرين.",
+      "sourceReference": "مانغا دراغون بول - أكيرا تورياما",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "an_09",
+      "categoryId": "anime",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "في فيلم استوديو جيبلي الحائز على الأوسكار «Spirited Away»، ما هو الاسم الجديد الذي أعطته الساحرة يوبابا للطفلة تشيهيرو؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "سين (Sen)"
+        },
+        {
+          "id": "opt_2",
+          "text": "كيكي (Kiki)"
+        },
+        {
+          "id": "opt_3",
+          "text": "سان (San)"
+        },
+        {
+          "id": "opt_4",
+          "text": "شيزوكو (Shizuku)"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "سرقت الساحرة اسمها تشيهيرو وأطلقت عليها اسم \"سين\" لتنسى هويتها في عالم الأرواح.",
+      "sourceReference": "أرشيف استوديو غيبلي - هاياو ميازاكي",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "an_10",
+      "categoryId": "anime",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "في أنيمي «Jujutsu Kaisen»، ما هو اسم التقنية الحصينة الأكثر شهرة للمدرب غوجو ساتورو؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "اللامحدودية (Limitless) وتوسيع النطاق: الفراغ اللانهائي"
+        },
+        {
+          "id": "opt_2",
+          "text": "تفكيك الكراهية"
+        },
+        {
+          "id": "opt_3",
+          "text": "الوميض الأسود"
+        },
+        {
+          "id": "opt_4",
+          "text": "طرد الأرواح بالظل"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "يمتلك غوجو ساتورو عيون الست والتقنية الوراثية لعشيرة غوجو اللامحدودية.",
+      "sourceReference": "مانغا جوجوتسو كايسن - غيغي أكوتامي",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "an_11",
+      "categoryId": "anime",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "في أنيمي «Steins;Gate»، ما هو الجهاز المنزلي الغريب الذي استُخدم بالصدفة لإرسال رسائل نصية عبر الزمن؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "فرن الميكروويف (PhoneWave)"
+        },
+        {
+          "id": "opt_2",
+          "text": "الغسالة الكهربائية"
+        },
+        {
+          "id": "opt_3",
+          "text": "جهاز الراديو القديم"
+        },
+        {
+          "id": "opt_4",
+          "text": "التلفزيون الكاثودي"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "اكتشف أوكابي رينتارو أن الميكروويف المتصل بالهاتف يرسل رسائل D-Mails إلى الماضي.",
+      "sourceReference": "وايت فوكس برودكشنز - شتاينز غيت",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "an_12",
+      "categoryId": "anime",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "في أنيمي «Bleach»، ما هو الاسم الذي يُطلق على السيف الروحي الخاص بحاصدي الأرواح (الشينيغامي)؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "زانباكتو (Zanpakuto)"
+        },
+        {
+          "id": "opt_2",
+          "text": "كوناي"
+        },
+        {
+          "id": "opt_3",
+          "text": "تيتسوكي"
+        },
+        {
+          "id": "opt_4",
+          "text": "شيكاي"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "الزانباكتو هو سيف الشينيغامي الحي الذي يملك إطلاقين: الشيكاي والبانكاي.",
+      "sourceReference": "مانغا بليتش - تايت كوبو",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "an_13",
+      "categoryId": "anime",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "في أنيمي «Code Geass»، ما هي القوة المطلقة التي تمنحها العيون لـ لولوش لامبيروج؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "غياس الطاعة المطلقة"
+        },
+        {
+          "id": "opt_2",
+          "text": "قراءة الأفكار"
+        },
+        {
+          "id": "opt_3",
+          "text": "التنبؤ بالمستقبل"
+        },
+        {
+          "id": "opt_4",
+          "text": "التحكم بالذكريات"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "قوة الغياس لدى لولوش تجبر أي شخص على تنفيذ أمر واحد حتمي دون مقاومة.",
+      "sourceReference": "استوديو سنرايز - كود غياس",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "an_14",
+      "categoryId": "anime",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "في أنيمي «One Punch Man»، ما هو روتين التدريب اليومي السري الذي يدعي سايتاما أنه سبب قوته الجبارة؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "100 ضغط، 100 بطن، 100 قرفصاء، وجري 10 كم يومياً"
+        },
+        {
+          "id": "opt_2",
+          "text": "رفع أثقال 500 كجم يومياً"
+        },
+        {
+          "id": "opt_3",
+          "text": "التأمل في قمم الجبال لمدة 10 سنوات"
+        },
+        {
+          "id": "opt_4",
+          "text": "شرب إكسير الطاقة السري"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "صدم سايتاما الجميع بأن تمارينه اليومية العادية (دون تكييف في الصيف والشتاء) كانت سر قوته.",
+      "sourceReference": "مانغا ون بنش مان - ONE و يوسوكي موراتا",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "an_15",
+      "categoryId": "anime",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "في أنيمي «Vinland Saga»، ما هي الدولة الإسكندنافية التي ينتمي إليها بطل القصة ثورفين؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "آيسلندا"
+        },
+        {
+          "id": "opt_2",
+          "text": "السويد"
+        },
+        {
+          "id": "opt_3",
+          "text": "فنلندا"
+        },
+        {
+          "id": "opt_4",
+          "text": "إنجلترا"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "نشأ ثورفين في قرية ساحلية في آيسلندا قبل انطلاقه في حروب الفايكنغ مع أشيلاد.",
+      "sourceReference": "مانغا فينلاند ساغا - ماكوتو يوكيمورا",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "an_16",
+      "categoryId": "anime",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "ما اسم الحاكم القديم وحامل ختم الكيوبي في أنيمي «ناروتو» الذي خطط لحرب النينجا العظمى الرابعة؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "أوتشيها مادارا"
+        },
+        {
+          "id": "opt_2",
+          "text": "أوروتشيمارو"
+        },
+        {
+          "id": "opt_3",
+          "text": "دانزو"
+        },
+        {
+          "id": "opt_4",
+          "text": "زابوزا"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "أوتشيها مادارا أطلق مشروع تسوكي نو مي (خطة عين القمر) في حرب النينجا.",
+      "sourceReference": "مانغا ناروتو شيبودن",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "an_17",
+      "categoryId": "anime",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "في أنيمي «Monster» المقتبس من مانغا ناوكي أوراساوا، ما اسم الطبيب الجراح الياباني بطل القصة؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "د. كينزو تينما"
+        },
+        {
+          "id": "opt_2",
+          "text": "يوهان ليبرت"
+        },
+        {
+          "id": "opt_3",
+          "text": "المفتش رونغه"
+        },
+        {
+          "id": "opt_4",
+          "text": "د. غريميرا"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "د. تينما جراح الأعصاب في ألمانيا أنقذ حياة الطفل يوهان ليبرت لتتوالى أحداث الإثارة النفسية.",
+      "sourceReference": "مانغا مونستر - ناوكي أوراساوا",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "an_18",
+      "categoryId": "anime",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "في أنيمي «My Hero Academia»، ما اسم القوة الوراثية التي منحها أول مايت لـ ديكو (ميدوريا)؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "ون فور أول (One For All)"
+        },
+        {
+          "id": "opt_2",
+          "text": "أول فور ون (All For One)"
+        },
+        {
+          "id": "opt_3",
+          "text": "الانفجار الحركي"
+        },
+        {
+          "id": "opt_4",
+          "text": "النصف بارد ونصف حار"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "ميزة One For All تنتقل بين الأجيال عبر التنازل وتخزن القوة البدنية الهائلة.",
+      "sourceReference": "مانغا أكاديمية بطلي - كوهي هوريكوشي",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "an_19",
+      "categoryId": "anime",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "ما اسم السفينة الأولى لطاقم قبعة القش في «One Piece» قبل حصولهم على الثاوزند ساني؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "غوينغ ميري (Going Merry)"
+        },
+        {
+          "id": "opt_2",
+          "text": "ريد فورس"
+        },
+        {
+          "id": "opt_3",
+          "text": "موبي ديك"
+        },
+        {
+          "id": "opt_4",
+          "text": "أوروجاكسون"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "أهداهم إياها كايا في قرية سيروب وظلت معهم حتى وداعها المؤثر في إينيس لوبي.",
+      "sourceReference": "أرشيف ون بيس الرسمي",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "an_20",
+      "categoryId": "anime",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "من هو مبتكر مانغا «المحقق كونان» (Detective Conan) التي انطلقت عام 1994؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "غوشو أوياما"
+        },
+        {
+          "id": "opt_2",
+          "text": "أكيرا تورياما"
+        },
+        {
+          "id": "opt_3",
+          "text": "إييتشيرو أودا"
+        },
+        {
+          "id": "opt_4",
+          "text": "ماساشي كيشيموتو"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "المانغاكا الياباني غوشو أوياما ألّف ورسم مغامرات سينشي كودو (كونان إيدوجاوا).",
+      "sourceReference": "مجلة شونن صنداي اليابانية",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "hh_01",
+      "categoryId": "hussaini_heritage",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "في أي عام هجري وقعت فاجعة كربلاء واستشهاد الإمام الحسين بن علي (عليهما السلام)؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "61 للهجرة"
+        },
+        {
+          "id": "opt_2",
+          "text": "50 للهجرة"
+        },
+        {
+          "id": "opt_3",
+          "text": "40 للهجرة"
+        },
+        {
+          "id": "opt_4",
+          "text": "73 للهجرة"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "وقعت واقعة الطف يوم العاشر من المحرم سنة 61 للهجرة.",
+      "sourceReference": "الشيخ المفيد - الإرشاد في معرفة حجج الله على العباد",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "hh_02",
+      "categoryId": "hussaini_heritage",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "من كان حامل لواء الإمام الحسين (عليه السلام) في كربلاء وقائد معسكره وساقي عطاشى كربلاء؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "العباس بن علي (أبو الفضل)"
+        },
+        {
+          "id": "opt_2",
+          "text": "علي الأكبر"
+        },
+        {
+          "id": "opt_3",
+          "text": "حبيب بن مظاهر"
+        },
+        {
+          "id": "opt_4",
+          "text": "مسلم بن عوسجة"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "أبو الفضل العباس بن أمير المؤمنين (ع) كان حامل لواء الحسين وساقي العطاشى وقمر بني هاشم.",
+      "sourceReference": "السيد ابن طاووس - اللهوف في قتلى الطفوف",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "hh_03",
+      "categoryId": "hussaini_heritage",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "من هو أول شهيد من بني هاشم برز إلى القتال في معركة كربلاء؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "علي الأكبر بن الحسين"
+        },
+        {
+          "id": "opt_2",
+          "text": "القاسم بن الحسن"
+        },
+        {
+          "id": "opt_3",
+          "text": "عبد الله بن جعفر"
+        },
+        {
+          "id": "opt_4",
+          "text": "العباس بن علي"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "علي الأكبر (ع) كان أول من استأذن وخرج للقتال من الهاشميين، وقال فيه الإمام الحسين: «أشبه الناس خَلقاً وخُلقاً ومنطقاً برسولك».",
+      "sourceReference": "مقاتل الطالبيين لأبي الفرج الأصفهاني والشيخ المفيد في الإرشاد",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "hh_04",
+      "categoryId": "hussaini_heritage",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "من هو سفير الإمام الحسين (عليه السلام) إلى أهل الكوفة الذي استُشهد فيها؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "مسلم بن عقيل"
+        },
+        {
+          "id": "opt_2",
+          "text": "قيس بن مسهر الصيداوي"
+        },
+        {
+          "id": "opt_3",
+          "text": "ميثم التمار"
+        },
+        {
+          "id": "opt_4",
+          "text": "سليمان بن رزين"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "بعثه الإمام الحسين سفيراً وممثلاً له إلى الكوفة لأخذ البيعة واستشهد يوم التاسع من ذي الحجة سنة 60هـ.",
+      "sourceReference": "تاريخ الطبري والإرشاد للمفيد",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "hh_05",
+      "categoryId": "hussaini_heritage",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "ما اسم القائد العسكري الذي كان في جيش ابن سعد ثم تاب وانضم إلى معسكر الإمام الحسين (ع) صبيحة عاشوراء؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "الحر بن يزيد الرياحي"
+        },
+        {
+          "id": "opt_2",
+          "text": "زهير بن القين"
+        },
+        {
+          "id": "opt_3",
+          "text": "برير بن خضير"
+        },
+        {
+          "id": "opt_4",
+          "text": "نافع بن هلال"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "تاب الحر بن يزيد الرياحي وقال: «إني أخير نفسي بين الجنة والنار، والله لا أختار على الجنة شيئاً».",
+      "sourceReference": "مقتل الحسين لأبي مخنف واللهوف لابن طاووس",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "hh_06",
+      "categoryId": "hussaini_heritage",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "من ألقت الخطبة التاريخية البليغة في قصر الكوفة ومجلس دمشق دفاعاً عن نهضة عاشوراء وفضحت الطغيان؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "السيدة زينب بنت علي (عليها السلام)"
+        },
+        {
+          "id": "opt_2",
+          "text": "أم البنين"
+        },
+        {
+          "id": "opt_3",
+          "text": "السيدة سكينة بنت الحسين"
+        },
+        {
+          "id": "opt_4",
+          "text": "السيدة رباب"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "العقيلة زينب (ع) قادت قافلة السبايا وخطبت خطبتها الشهيرة: «أظننت يا يزيد حيث أخذت علينا أقطار الأرض... فكد كيدك واسع سعيك... فوالله لا تمحو ذكرنا».",
+      "sourceReference": "بلاغات النساء لابن طيفور والإرشاد للمفيد",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "hh_07",
+      "categoryId": "hussaini_heritage",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "من هو الصحابي الجليل كبير السن الذي كان شيخ أنصار الحسين وقائد ميسرة جيشه في كربلاء؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "حبيب بن مظاهر الأسدي"
+        },
+        {
+          "id": "opt_2",
+          "text": "مسلم بن عوسجة"
+        },
+        {
+          "id": "opt_3",
+          "text": "عابس بن أبي شبيب الشاكري"
+        },
+        {
+          "id": "opt_4",
+          "text": "جون بن حوي"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "حبيب بن مظاهر الأسدي كان من وجوه الشيعة وأصحاب الإمام علي والحسين وقاد الميسرة في الطف.",
+      "sourceReference": "أعيان الشيعة للسيد محسن الأمين",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "hh_08",
+      "categoryId": "hussaini_heritage",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "في أي يوم هجري يوافق إحياء «زيارة الأربعين» للإمام الحسين (عليه السلام) سنوياً؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "20 صفر"
+        },
+        {
+          "id": "opt_2",
+          "text": "10 محرم"
+        },
+        {
+          "id": "opt_3",
+          "text": "1 ربيع الأول"
+        },
+        {
+          "id": "opt_4",
+          "text": "15 شعبان"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "زيارة الأربعين توافق العشرين من شهر صفر، وفيها ورد حديث الإمام العسكري (ع): «علامات المؤمن خمس... وزيارة الأربعين».",
+      "sourceReference": "الشيخ الطوسي - مصباح المتهجد والتهذيب",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "hh_09",
+      "categoryId": "hussaini_heritage",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "من هو الصحابي الجليل الذي يُعد أول زائر لقبر الإمام الحسين (عليه السلام) في كربلاء برفقة عطية العوفي؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "جابر بن عبد الله الأنصاري"
+        },
+        {
+          "id": "opt_2",
+          "text": "حذيفة بن اليمان"
+        },
+        {
+          "id": "opt_3",
+          "text": "أبو ذر الغفاري"
+        },
+        {
+          "id": "opt_4",
+          "text": "سلمان المحمدي"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "وفد الصحابي جابر بن عبد الله الأنصاري إلى كربلاء في أول أربعين وهو كفيف ومعه عطية العوفي وزار الإمام الحسين.",
+      "sourceReference": "بشارة المصطفى للطبري ومقتل الخوارزمي",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "hh_10",
+      "categoryId": "hussaini_heritage",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "ما هي الزيارة المأثورة الشهيرة عن الإمام الباقر (ع) لقراءة مصاب عاشوراء والتبري من قتلة الحسين؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "زيارة عاشوراء"
+        },
+        {
+          "id": "opt_2",
+          "text": "زيارة وارث"
+        },
+        {
+          "id": "opt_3",
+          "text": "الزيارة الجامعة الكبيرة"
+        },
+        {
+          "id": "opt_4",
+          "text": "زيارة الناحية المقدسة"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "روى علقمة بن محمد الحضرمي عن الإمام الباقر (ع) فضل وأجر قراءة زيارة عاشوراء.",
+      "sourceReference": "الشيخ الطوسي - مصباح المتهجد وكامل الزيارات لابن قولويه",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "hh_11",
+      "categoryId": "hussaini_heritage",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "من هو الشاعر الحسيني الرائد الذي لُقب بـ «شاعر الطف» وصاحب القصيدة الخالدة «أحرم الحجاج عن لذاتهم»؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "الشيخ حسن الدمستاني"
+        },
+        {
+          "id": "opt_2",
+          "text": "السيد حيدر الحلي"
+        },
+        {
+          "id": "opt_3",
+          "text": "دعبل الخزاعي"
+        },
+        {
+          "id": "opt_4",
+          "text": "الشريف الرضي"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "الشيخ حسن الدمستاني البحراني (المتوفى 1181هـ) صاحب اللامية الحسينية الشهيرة.",
+      "sourceReference": "أدب الطف للسيد جواد شبر",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "hh_12",
+      "categoryId": "hussaini_heritage",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "ما اسم الإمام المعصوم الذي شهد واقعة الطف وكان مريضاً وبقي حجة لله بعد استشهاد أبيه الحسين؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "الإمام علي بن الحسين زين العابدين (ع)"
+        },
+        {
+          "id": "opt_2",
+          "text": "الإمام محمد الباقر (ع)"
+        },
+        {
+          "id": "opt_3",
+          "text": "الإمام جعفر الصادق (ع)"
+        },
+        {
+          "id": "opt_4",
+          "text": "الإمام موسى الكاظم (ع)"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "الإمام السجاد زين العابدين (ع) حفظ الله به نسل الإمامة ورافق العائلة إلى الكوفة والشام ثم المدينة.",
+      "sourceReference": "الشيخ المفيد - الإرشاد",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "hh_13",
+      "categoryId": "hussaini_heritage",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "ما هي التسمية التاريخية للأرض التي اشترى الإمام الحسين (ع) مساحتها من أهل نينوى والغاضرية وتصدق بها عليهم؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "أرض كربلاء (الحائر الحسيني)"
+        },
+        {
+          "id": "opt_2",
+          "text": "وادي السلام"
+        },
+        {
+          "id": "opt_3",
+          "text": "طريق عين الوردة"
+        },
+        {
+          "id": "opt_4",
+          "text": "مرج راهط"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "اشترى الإمام الحسين مساحة من أرض كربلاء بستين ألف درهم واشترط عليهم أن يدلوا على قبره ويضيفوا زواره.",
+      "sourceReference": "كامل الزيارات لابن قولويه ومجمع البحرين للطريحي",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "hh_14",
+      "categoryId": "hussaini_heritage",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "من هو الطفل الرضيع للإمام الحسين (عليه السلام) الذي استُشهد عطشاناً على يد حرملة بن كاهل؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "عبد الله الرضيع (علي الأصغر)"
+        },
+        {
+          "id": "opt_2",
+          "text": "جعفر بن الحسين"
+        },
+        {
+          "id": "opt_3",
+          "text": "محمد بن الحسين"
+        },
+        {
+          "id": "opt_4",
+          "text": "إبراهيم بن الحسين"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "استشهد عبد الله الرضيع بسهم في نحره وهو بين يدي أبيه الحسين، ورمى الإمام بدمه نحو السماء.",
+      "sourceReference": "اللهوف في قتلى الطفوف لابن طاووس",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "hh_15",
+      "categoryId": "hussaini_heritage",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "من هو الشاعر الحسيني العباسي الذي أنشد أمام الإمام الرضا (ع) تائيته الشهيرة: «مدارسُ آياتٍ خلت من تلاوةٍ»؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "دعبل الخزاعي"
+        },
+        {
+          "id": "opt_2",
+          "text": "الكميت بن زيد الأسدي"
+        },
+        {
+          "id": "opt_3",
+          "text": "السيد الحميري"
+        },
+        {
+          "id": "opt_4",
+          "text": "أبو فراس الحمداني"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "أنشد دعبل الخزاعي تائيته بحضرة الإمام الرضا (ع) فبكى الإمام وأعطاه جبته وخاتمه.",
+      "sourceReference": "عيون أخبار الرضا للشيخ الصدوق والأغاني للأصفهاني",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "hh_16",
+      "categoryId": "hussaini_heritage",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "من هي والدة أبي الفضل العباس وإخوته عثمان وجعفر وعبد الله الذين استشهدوا في كربلاء؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "أم البنين (فاطمة بنت حزام الكلابية)"
+        },
+        {
+          "id": "opt_2",
+          "text": "أسماء بنت عميس"
+        },
+        {
+          "id": "opt_3",
+          "text": "خولة الحنفية"
+        },
+        {
+          "id": "opt_4",
+          "text": "ليلى بنت مسعود"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "السيدة الجليلة أم البنين ضربت أروع أمثلة الإيثار والمواساة لأهل البيت (ع).",
+      "sourceReference": "أعيان الشيعة ومقاتل الطالبيين",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "hh_17",
+      "categoryId": "hussaini_heritage",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "ما هي العبارة الشهيرة التي قالها الصحابي عابس بن أبي شبيب الشاكري عندما ألقى درعه ومغفره في كربلاء؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "«حب الحسين أجنني»"
+        },
+        {
+          "id": "opt_2",
+          "text": "«هيهات منا الذلة»"
+        },
+        {
+          "id": "opt_3",
+          "text": "«نحن على الحق مبصرون»"
+        },
+        {
+          "id": "opt_4",
+          "text": "«لا أرى الموت إلا سعادة»"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "عندما تحامى جيش الأعداء قتاله لشجاعته، نزع درعه وخاض غمار المعركة مجاهداً.",
+      "sourceReference": "تاريخ الطبري وأعيان الشيعة",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "hh_18",
+      "categoryId": "hussaini_heritage",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "ما اسم المكان المرتفع التذكاري القريب من الحرم الحسيني في كربلاء الذي وقفت عليه السيدة زينب لمعاينة المعركة؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "التل الزينبي"
+        },
+        {
+          "id": "opt_2",
+          "text": "مقام الكف"
+        },
+        {
+          "id": "opt_3",
+          "text": "المخيم الحسيني"
+        },
+        {
+          "id": "opt_4",
+          "text": "مرقد ابن فهد"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "التل الزينبي ربوة أثرية مرتفعة تقع غرب الصحن الحسيني الشريف تخلد وقفة السيدة زينب (ع).",
+      "sourceReference": "تاريخ وتراث كربلاء المقدسة",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "hh_19",
+      "categoryId": "hussaini_heritage",
+      "language": "ar",
+      "difficulty": "hard",
+      "prompt": "من هو الرادود والمنشد العراقي الرائد الملقب بـ «عميد المنبر الحسيني» وصاحب القصيدة الخالدة «يبو العباس»؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "حمزة الصغير (المرحوم حمزة الزغير)"
+        },
+        {
+          "id": "opt_2",
+          "text": "ياسين الرميثي"
+        },
+        {
+          "id": "opt_3",
+          "text": "عبد الرضا الرادود"
+        },
+        {
+          "id": "opt_4",
+          "text": "وطبان الكربلائي"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "حمزة الزغير الكربلائي (1921-1976م) ترك تراثاً حسوسياً فريداً في تاريخ اللطميات والعزاء العراقي.",
+      "sourceReference": "تاريخ الرواديد والمنبر الحسيني في كربلاء",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "hh_20",
+      "categoryId": "hussaini_heritage",
+      "language": "ar",
+      "difficulty": "medium",
+      "prompt": "ما هي العبارة الخالدة التي أطلقها الإمام الحسين (عليه السلام) في كربلاء معلناً رفض الخضوع للظلم؟",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "«هيهات منّا الذلّة»"
+        },
+        {
+          "id": "opt_2",
+          "text": "«الصبر مفتاح الفرج»"
+        },
+        {
+          "id": "opt_3",
+          "text": "«العز في القناعة»"
+        },
+        {
+          "id": "opt_4",
+          "text": "«لكل أجل كتاب»"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "قال الإمام الحسين (ع): «ألا وإن الدعي بن الدعي قد ركز بين اثنتين، بين السلة والذلة، وهيهات منا الذلة، يأبى الله لنا ذلك ورسوله والمؤمنون».",
+      "sourceReference": "تحف العقول لابن شعبة الحراني واللهوف لابن طاووس",
+      "mediaType": "text",
+      "status": "published",
+      "version": 1,
+      "createdAt": "2026-01-01T00:00:00Z",
+      "updatedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "easy",
+      "prompt": "=cmd|’ /C calc’!A0",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "+calc"
+        },
+        {
+          "id": "opt_2",
+          "text": "خيار 2"
+        },
+        {
+          "id": "opt_3",
+          "text": "خيار 3"
+        },
+        {
+          "id": "opt_4",
+          "text": "خيار 4"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "mediaType": "text",
+      "status": "published",
+      "id": "q_1789548197491_4g42e",
+      "version": 1,
+      "createdAt": "2026-09-16T08:43:17.491Z",
+      "updatedAt": "2026-09-16T08:43:17.491Z"
+    },
+    {
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "easy",
+      "prompt": "=cmd|’ /C calc’!A0",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "+calc"
+        },
+        {
+          "id": "opt_2",
+          "text": "خيار 2"
+        },
+        {
+          "id": "opt_3",
+          "text": "خيار 3"
+        },
+        {
+          "id": "opt_4",
+          "text": "خيار 4"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "mediaType": "text",
+      "status": "published",
+      "id": "q_1789548217146_16w5v",
+      "version": 1,
+      "createdAt": "2026-09-16T08:43:37.146Z",
+      "updatedAt": "2026-09-16T08:43:37.146Z"
+    },
+    {
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "easy",
+      "prompt": "=cmd|’ /C calc’!A0",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "+calc"
+        },
+        {
+          "id": "opt_2",
+          "text": "خيار 2"
+        },
+        {
+          "id": "opt_3",
+          "text": "خيار 3"
+        },
+        {
+          "id": "opt_4",
+          "text": "خيار 4"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "mediaType": "text",
+      "status": "published",
+      "id": "q_1789548238346_fymoh",
+      "version": 1,
+      "createdAt": "2026-09-16T08:43:58.346Z",
+      "updatedAt": "2026-09-16T08:43:58.346Z"
+    },
+    {
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "easy",
+      "prompt": "=cmd|’ /C calc’!A0",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "+calc"
+        },
+        {
+          "id": "opt_2",
+          "text": "خيار 2"
+        },
+        {
+          "id": "opt_3",
+          "text": "خيار 3"
+        },
+        {
+          "id": "opt_4",
+          "text": "خيار 4"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "mediaType": "text",
+      "status": "published",
+      "id": "q_1789548275303_adull",
+      "version": 1,
+      "createdAt": "2026-09-16T08:44:35.303Z",
+      "updatedAt": "2026-09-16T08:44:35.303Z"
+    },
+    {
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "easy",
+      "prompt": "=cmd|’ /C calc’!A0",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "+calc"
+        },
+        {
+          "id": "opt_2",
+          "text": "خيار 2"
+        },
+        {
+          "id": "opt_3",
+          "text": "خيار 3"
+        },
+        {
+          "id": "opt_4",
+          "text": "خيار 4"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "mediaType": "text",
+      "status": "published",
+      "id": "q_1789550753212_2ipac",
+      "version": 1,
+      "createdAt": "2026-09-16T09:25:53.212Z",
+      "updatedAt": "2026-09-16T09:25:53.212Z"
+    },
+    {
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "easy",
+      "prompt": "=cmd|’ /C calc’!A0",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "+calc"
+        },
+        {
+          "id": "opt_2",
+          "text": "خيار 2"
+        },
+        {
+          "id": "opt_3",
+          "text": "خيار 3"
+        },
+        {
+          "id": "opt_4",
+          "text": "خيار 4"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "mediaType": "text",
+      "status": "published",
+      "id": "q_1789551617114_3wcsv",
+      "version": 1,
+      "createdAt": "2026-09-16T09:40:17.114Z",
+      "updatedAt": "2026-09-16T09:40:17.114Z"
+    },
+    {
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "easy",
+      "prompt": "=cmd|’ /C calc’!A0",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "+calc"
+        },
+        {
+          "id": "opt_2",
+          "text": "خيار 2"
+        },
+        {
+          "id": "opt_3",
+          "text": "خيار 3"
+        },
+        {
+          "id": "opt_4",
+          "text": "خيار 4"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "mediaType": "text",
+      "status": "published",
+      "id": "q_1789557067641_eu8ww",
+      "version": 1,
+      "createdAt": "2026-09-16T11:11:07.641Z",
+      "updatedAt": "2026-09-16T11:11:07.641Z"
+    },
+    {
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "easy",
+      "prompt": "=cmd|’ /C calc’!A0",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "+calc"
+        },
+        {
+          "id": "opt_2",
+          "text": "خيار 2"
+        },
+        {
+          "id": "opt_3",
+          "text": "خيار 3"
+        },
+        {
+          "id": "opt_4",
+          "text": "خيار 4"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "mediaType": "text",
+      "status": "published",
+      "id": "q_1789557119194_r1je0",
+      "version": 1,
+      "createdAt": "2026-09-16T11:11:59.194Z",
+      "updatedAt": "2026-09-16T11:11:59.194Z"
+    },
+    {
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "easy",
+      "prompt": "=cmd|’ /C calc’!A0",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "+calc"
+        },
+        {
+          "id": "opt_2",
+          "text": "خيار 2"
+        },
+        {
+          "id": "opt_3",
+          "text": "خيار 3"
+        },
+        {
+          "id": "opt_4",
+          "text": "خيار 4"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "mediaType": "text",
+      "status": "published",
+      "id": "q_1789634381496_xo1v1",
+      "version": 1,
+      "createdAt": "2026-09-17T08:39:41.496Z",
+      "updatedAt": "2026-09-17T08:39:41.496Z"
+    },
+    {
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "easy",
+      "prompt": "=cmd|’ /C calc’!A0",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "+calc"
+        },
+        {
+          "id": "opt_2",
+          "text": "خيار 2"
+        },
+        {
+          "id": "opt_3",
+          "text": "خيار 3"
+        },
+        {
+          "id": "opt_4",
+          "text": "خيار 4"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "mediaType": "text",
+      "status": "published",
+      "id": "q_1789634745900_hvt94",
+      "version": 1,
+      "createdAt": "2026-09-17T08:45:45.900Z",
+      "updatedAt": "2026-09-17T08:45:45.900Z"
+    },
+    {
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "easy",
+      "prompt": "=cmd|’ /C calc’!A0",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "+calc"
+        },
+        {
+          "id": "opt_2",
+          "text": "خيار 2"
+        },
+        {
+          "id": "opt_3",
+          "text": "خيار 3"
+        },
+        {
+          "id": "opt_4",
+          "text": "خيار 4"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "mediaType": "text",
+      "status": "published",
+      "id": "q_1789634813594_ykkno",
+      "version": 1,
+      "createdAt": "2026-09-17T08:46:53.594Z",
+      "updatedAt": "2026-09-17T08:46:53.594Z"
+    },
+    {
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "easy",
+      "prompt": "=cmd|’ /C calc’!A0",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "+calc"
+        },
+        {
+          "id": "opt_2",
+          "text": "خيار 2"
+        },
+        {
+          "id": "opt_3",
+          "text": "خيار 3"
+        },
+        {
+          "id": "opt_4",
+          "text": "خيار 4"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "mediaType": "text",
+      "status": "published",
+      "id": "q_1789641502275_tceg8",
+      "version": 1,
+      "createdAt": "2026-09-17T10:38:22.275Z",
+      "updatedAt": "2026-09-17T10:38:22.275Z"
+    },
+    {
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "easy",
+      "prompt": "=cmd|’ /C calc’!A0",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "+calc"
+        },
+        {
+          "id": "opt_2",
+          "text": "خيار 2"
+        },
+        {
+          "id": "opt_3",
+          "text": "خيار 3"
+        },
+        {
+          "id": "opt_4",
+          "text": "خيار 4"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "mediaType": "text",
+      "status": "published",
+      "id": "q_1790842158214_eqln8",
+      "version": 1,
+      "createdAt": "2026-10-01T08:09:18.214Z",
+      "updatedAt": "2026-10-01T08:09:18.214Z"
+    },
+    {
+      "categoryId": "riddles_logic",
+      "language": "ar",
+      "difficulty": "easy",
+      "prompt": "=cmd|’ /C calc’!A0",
+      "options": [
+        {
+          "id": "opt_1",
+          "text": "+calc"
+        },
+        {
+          "id": "opt_2",
+          "text": "خيار 2"
+        },
+        {
+          "id": "opt_3",
+          "text": "خيار 3"
+        },
+        {
+          "id": "opt_4",
+          "text": "خيار 4"
+        }
+      ],
+      "correctOptionId": "opt_1",
+      "mediaType": "text",
+      "status": "published",
+      "id": "q_1790842215390_54j75",
+      "version": 1,
+      "createdAt": "2026-10-01T08:10:15.390Z",
+      "updatedAt": "2026-10-01T08:10:15.390Z"
+    }
+  ],
+  "version": 1
+}

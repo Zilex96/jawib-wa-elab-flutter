@@ -1,0 +1,46 @@
+version: '3.8'
+
+services:
+  # -----------------------------------------------------
+  # 1. PostgreSQL Database Service (Questions & Audit DB)
+  # -----------------------------------------------------
+  postgres:
+    image: postgres:16-alpine
+    container_name: jawib_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: jawib_user
+      POSTGRES_PASSWORD: jawib_secret_password_change_me
+      POSTGRES_DB: jawib_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U jawib_user -d jawib_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # -----------------------------------------------------
+  # 2. Jawib Wa El'ab Game Server (Socket.IO + REST API)
+  # -----------------------------------------------------
+  game-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: jawib_server
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      NODE_ENV: production
+      PORT: 4000
+      DATABASE_URL: postgresql://jawib_user:jawib_secret_password_change_me@postgres:5432/jawib_db
+    ports:
+      - "4000:4000"
+
+volumes:
+  pgdata:
+    driver: local
